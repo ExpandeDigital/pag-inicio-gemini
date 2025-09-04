@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE CERO A CIEN - Tu Co-piloto Estratégico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D1117; /* Azul medianoche muy oscuro */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-gold {
+            color: #D4AF37; /* Dorado metálico elegante */
+        }
+        .bg-gold {
+            background-color: #D4AF37;
+        }
+        .border-gold {
+            border-color: #D4AF37;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(13, 17, 23, 0.8), rgba(13, 17, 23, 1)), url('https://placehold.co/1920x1080/0D1117/FFFFFF?text=Visión+Estratégica');
+            background-size: cover;
+            background-position: center;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header / Nav -->
+    <header class="fixed top-0 left-0 right-0 bg-black bg-opacity-30 backdrop-blur-md z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo Placeholder -->
+            <div class="text-2xl font-bold text-white">
+                <span class="text-gold">DE CERO</span> A CIEN
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#servicios" class="text-gray-300 hover:text-gold transition duration-300">Servicios</a>
+                <a href="#problema" class="text-gray-300 hover:text-gold transition duration-300">El Desafío</a>
+                <a href="#solucion" class="text-gray-300 hover:text-gold transition duration-300">Nuestra Promesa</a>
+            </nav>
+            <a href="#cta" class="hidden md:block bg-gold text-gray-900 font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">
+                Agendar Sesión
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. Sección Hero -->
+    <section id="hero" class="hero-bg min-h-screen flex items-center justify-center text-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-6 fade-in">La soledad en la cima de la montaña ha terminado.</h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 fade-in" style="transition-delay: 200ms;">Transformamos la incertidumbre del estratega en un plan de crecimiento con un sistema de IA como co-piloto y un equipo de mentores a tu lado.</p>
+                <a href="#cta" class="bg-gold text-gray-900 font-bold text-lg py-4 px-10 rounded-full hover:bg-yellow-500 transition duration-300 inline-block shadow-lg fade-in" style="transition-delay: 400ms;">
+                    Agendar Sesión Estratégica
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Sección de Problema -->
+    <section id="problema" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                 <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gold fade-in">El Vértigo de Decidir a Ciegas</h2>
+                 <p class="text-lg text-gray-400 fade-in">Hemos estado en esa cima. Hemos sentido el peso de apostar el futuro en una decisión, ahogados en un mar de información pero sedientos de sabiduría. La soledad del estratega es el enemigo silencioso del crecimiento. No por falta de pasión, sino por falta de un mapa y de un co-piloto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sección de Solución -->
+    <section id="solucion" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                 <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gold fade-in">Tu Cuarto Componente Fundador</h2>
+                 <p class="text-lg text-gray-300 mb-8 fade-in">DE CERO A CIEN no está aquí para darte más "tips". Estamos aquí para darte un sistema. Nos integramos en tu equipo como el aliado estratégico que te entrega un ecosistema de herramientas, comunidad y mentoría para que tomes cada decisión con la confianza de quien tiene un mapa claro.</p>
+                 <div class="border-t border-gold opacity-20 max-w-xs mx-auto mt-12 fade-in"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sección de Servicios -->
+    <section id="servicios" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gold fade-in">Un Sistema Diseñado para tu Crecimiento</h2>
+            <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+                <!-- Tarjeta 1: El Camino Dorado -->
+                <div class="border border-gold border-opacity-30 rounded-lg p-8 text-center fade-in">
+                    <h3 class="text-2xl font-bold mb-4">El Camino Dorado</h3>
+                    <p class="text-gray-400">Un sistema de IA que te entrega el mapa estratégico para construir tu negocio con precisión y claridad. Transforma la complejidad en un plan de acción, fase por fase.</p>
+                </div>
+                <!-- Tarjeta 2: Servicios de Alto Valor -->
+                <div class="border border-gold border-opacity-30 rounded-lg p-8 text-center fade-in" style="transition-delay: 200ms;">
+                    <h3 class="text-2xl font-bold mb-4">Servicios de Alto Valor</h3>
+                    <p class="text-gray-400">La mentoría y experiencia de fundadores que ya han recorrido el camino y se suben al auto contigo. Acelera tu aprendizaje y evita los errores costosos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sección de Llamado a la Acción Final -->
+    <section id="cta" class="py-20 text-center">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 fade-in">¿Listo para dejar de escalar en soledad?</h2>
+                <p class="text-lg text-gray-300 mb-8 fade-in">Tu visión merece un mapa claro y un co-piloto experto. Agenda una sesión estratégica gratuita con nosotros y descubre cómo podemos construir tu legado, juntos.</p>
+                <a href="#" class="bg-gold text-gray-900 font-bold text-lg py-4 px-10 rounded-full hover:bg-yellow-500 transition duration-300 inline-block shadow-lg fade-in">
+                    Agendar Mi Sesión Estratégica
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+             <p>&copy; 2025 DE CERO A CIEN. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple fade-in on scroll observer
+        document.addEventListener('DOMContentLoaded', () => {
+            const faders = document.querySelectorAll('.fade-in');
+            const appearOptions = {
+                threshold: 0.2,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const appearOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                });
+            }, appearOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        });
+    </script>
+
+</body>
+</html>
